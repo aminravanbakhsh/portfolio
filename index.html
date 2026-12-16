@@ -1,504 +1,442 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="UTF-8">
-        <meta http-equiv="X-UA-Compatible" content="IE=edge">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>Amin Ravanbakhsh</title>
-        <link rel="stylesheet" href="style.css">
-        <script src="https://kit.fontawesome.com/ccf28b8449.js" crossorigin="anonymous"></script>
-    </head>
-    <body>
-        <div id="header">
-            <div class="container">
-                <nav>
-                    <ul>
-                        <li><a href="#header">About</a></li>
-                        <li><a href="#education">Education</a></li>
-                        <li><a href="#honors">Honors</a></li>
-                        <li><a href="#work">Work Experience</a></li>
-                        <li><a href="#research">Research</a></li>
-                        <li><a href="#projects">Projects</a></li>
-                        <li><a href="#teaching">Teaching</a></li>
-                        <li><a href="#contact">Contact</a></li>
-                        <li><a target="_blank" href="./CV.pdf">CV</a></li>
-                    </ul>
-                </nav>
-                <div class="header-text">
-                    <div class="header-row">
-                        <div class="first-row-col1">
-                            <img src="./images/IMG_0174-3.jpg" alt="Amin Ravanbakhsh">
-                        </div>
-                        <div class="first-row-col2">
-                            <h2>About me</h2>
-                            <p>
-                                Hi! My name is Amin Ravanbakhsh, and I am a Master's student at the University of Waterloo. As a member of the <a href="https://uwaterloo.ca/data-analytics/">Data Analytics Lab</a>, I am fortunate to be supervised by Professor <a href="https://uwaterloo.ca/statistics-and-actuarial-science/profiles/ali-ghodsi">Ali Ghodsi</a>.<br><br>
-                                I am broadly interested in the problem of symbolic regression and how large language models could be used to solve this problem. My research focuses on developing a reasoning-based tool that leverages human guidance to solve symbolic regression.<br><br>
-                                I am also interested in Cybersecurity, Generative AI, Reinforcement learning and Stochastic Processes.
-                            </p>
-                        </div>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amin Ravanbakhsh — Machine Learning Engineer / Researcher</title>
+    <meta name="description" content="Amin Ravanbakhsh — machine learning engineer and researcher working on multimodal generation, editable vector graphics, LLM systems and symbolic regression.">
+    <meta property="og:title" content="Amin Ravanbakhsh — ML Engineer / Researcher">
+    <meta property="og:description" content="Multimodal generation at Huawei, LLM-based cybersecurity at BlackBerry, symbolic regression at the University of Waterloo.">
+    <meta property="og:image" content="https://aminravanbakhsh.com/images/IMG_0174-3.jpg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="progress" id="progress"></div>
+
+<header class="topbar" id="topbar">
+    <div class="wrap topbar-inner">
+        <a class="brand" href="#top"><span class="brand-mark">AR</span><span class="brand-name">Amin Ravanbakhsh</span></a>
+        <nav id="nav">
+            <a href="#slinky">Slinky</a>
+            <a href="#research">Research</a>
+            <a href="#experience">Experience</a>
+            <a href="#projects">Projects</a>
+            <a href="#about">About</a>
+            <a class="nav-cta" href="./CV.pdf" target="_blank" rel="noopener">CV ↗</a>
+        </nav>
+    </div>
+</header>
+
+<main id="top">
+
+<!-- ===================== HERO ===================== -->
+<section class="hero">
+    <svg class="hero-curves" id="heroCurves" aria-hidden="true" preserveAspectRatio="none"></svg>
+    <div class="hero-glow" aria-hidden="true"></div>
+
+    <div class="wrap hero-inner">
+        <div class="hero-text">
+            <p class="eyebrow reveal"><span class="dot"></span>Vancouver, BC · Canadian permanent resident</p>
+            <h1 class="reveal">Amin <em>Ravanbakhsh</em></h1>
+            <p class="hero-role reveal">Machine Learning Engineer&nbsp;/&nbsp;Researcher</p>
+            <p class="hero-lede reveal">
+                I build generative and language models that produce <strong>structured, usable outputs</strong>:
+                editable vector graphics at Huawei, LLM-based threat analysis at BlackBerry, and interpretable
+                equations from data at the University of Waterloo.
+            </p>
+            <div class="hero-actions reveal">
+                <a class="btn primary" href="#slinky">See the work</a>
+                <a class="btn" href="./CV.pdf" target="_blank" rel="noopener">Download CV</a>
+                <a class="btn ghost" href="mailto:amin.ravanbakhsh@uwaterloo.ca">Email me</a>
+            </div>
+        </div>
+
+        <div class="hero-portrait reveal">
+            <div class="portrait-ring">
+                <img src="./images/IMG_0174-3.jpg" alt="Portrait of Amin Ravanbakhsh">
+            </div>
+        </div>
+    </div>
+
+</section>
+
+<!-- ===================== SLINKY ===================== -->
+<section id="slinky" class="section">
+    <div class="wrap">
+        <div class="section-head reveal">
+            <p class="kicker">01 · Featured research · Huawei Graphics Team</p>
+            <h2>Slinky: <em>continuous</em> SVG editing from language</h2>
+            <p class="section-lede">
+                Slinky converts images or text into compact, editable SVGs and turns a natural-language
+                instruction into a <strong>continuous SVG slider</strong>. The result is one vector file whose
+                intermediate states are meaningful. It does not fade between two pictures. Submitted to CVPR 2027.
+            </p>
+        </div>
+
+        <div class="slinky-grid">
+            <!-- Interactive illustration -->
+            <div class="demo-card reveal">
+                <div class="demo-top">
+                    <span class="mono">instruction:</span> <span class="instr">"turn it into a sunset"</span>
+                </div>
+                <svg id="scene" viewBox="0 0 400 260" role="img" aria-label="Vector scene that changes from day to sunset as the slider moves">
+                    <defs>
+                        <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+                            <stop id="skyTop" offset="0%"/>
+                            <stop id="skyBot" offset="100%"/>
+                        </linearGradient>
+                        <radialGradient id="sunGlow">
+                            <stop offset="0%" id="glowStop" stop-opacity=".7"/>
+                            <stop offset="100%" id="glowStop2" stop-opacity="0"/>
+                        </radialGradient>
+                    </defs>
+                    <rect width="400" height="260" fill="url(#sky)"/>
+                    <circle id="glow" r="70" fill="url(#sunGlow)"/>
+                    <circle id="sun" r="24"/>
+                    <path d="M0 190 L70 120 L120 165 L190 95 L265 175 L320 130 L400 185 L400 260 L0 260Z" id="mtnBack"/>
+                    <path d="M0 215 Q100 185 200 210 T400 205 L400 260 L0 260Z" id="hill"/>
+                    <g id="house">
+                        <rect x="262" y="178" width="58" height="40" fill="#f2efe8"/>
+                        <path d="M255 180 L291 152 L327 180Z" fill="#b5523b"/>
+                        <rect id="win1" x="272" y="190" width="12" height="12"/>
+                        <rect id="win2" x="298" y="190" width="12" height="12"/>
+                        <rect x="284" y="200" width="12" height="18" fill="#6b4a3a"/>
+                    </g>
+                    <g id="stars"></g>
+                </svg>
+                <div class="slider-wrap">
+                    <input id="sceneSlider" type="range" min="0" max="8" value="0" step="0.01" aria-label="Edit strength">
+                    <div class="ticks" aria-hidden="true">
+                        <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
                     </div>
+                    <div class="slider-labels"><span>original</span><span id="tVal" class="mono">t = 0.00</span><span>edited</span></div>
+                </div>
+                <p class="demo-note">Hand-made illustration of the task, not model output. Nine keyframes (ticks) with geometry and color interpolated in between. The mountains, hill and house walls are never touched.</p>
+            </div>
+
+            <!-- Method -->
+            <div class="method reveal">
+                <h3>How it works</h3>
+                <ol class="pipeline">
+                    <li>
+                        <span class="step">1</span>
+                        <div>
+                            <strong>Vectorize compactly</strong>
+                            <p>Task-specific LoRA adapters on a shared <span class="hl">Qwen-Image-2.1</span> diffusion backbone. A learned abstraction removes unnecessary detail. Predicted color and distance-to-boundary fields then drive layered Bézier reconstruction.</p>
+                        </div>
+                    </li>
+                    <li>
+                        <span class="step">2</span>
+                        <div>
+                            <strong>Generate the edit trajectory</strong>
+                            <p>A multi-stage editing teacher is distilled into a generator that outputs <span class="hl">nine keyframes in four denoising steps</span>. It is trained with trajectory regression, DMD, progression and anti-fading losses.</p>
+                        </div>
+                    </li>
+                    <li>
+                        <span class="step">3</span>
+                        <div>
+                            <strong>Make it a slider</strong>
+                            <p>Regions and boundaries are matched across keyframes. The SVG then interpolates geometry and color itself, with no further inference.</p>
+                        </div>
+                    </li>
+                </ol>
+            </div>
+        </div>
+
+        <!-- Results -->
+        <div class="results reveal">
+            <h3>Results on Slinky-600 <span class="muted">(367 scene + 233 emoji edits)</span></h3>
+            <div class="results-grid">
+                <div class="result-card">
+                    <p class="result-title">Animated-slider rate</p>
+                    <div class="bar-row"><span>Slinky</span><div class="bar"><i style="--w:100%" class="accent"></i></div><b>100%</b></div>
+                    <div class="bar-row"><span>Claude / GPT / Gemini</span><div class="bar"><i style="--w:83%" class="range" data-min="74"></i></div><b>74–83%</b></div>
+                </div>
+                <div class="result-card big">
+                    <span class="big-num">21.6%</span>
+                    <p>lower endpoint LPIPS</p>
+                </div>
+                <div class="result-card big">
+                    <span class="big-num">2.0–8.6×</span>
+                    <p>faster generation</p>
+                </div>
+                <div class="result-card big">
+                    <span class="big-num">19–68%</span>
+                    <p>fewer path segments, at near-VTracer fidelity (static image-to-SVG)</p>
+                </div>
+                <div class="result-card big">
+                    <span class="big-num">Lowest</span>
+                    <p>ghosting among compared methods</p>
                 </div>
             </div>
         </div>
 
-        <div class="divider"></div>
-
-        <div id="education">
-            <div class="container">
-                <h1 class="sub-title">Education</h1>
-                <div class="education-list">
-                    <div class="education-row">
-                    <!-- <h3>Master</h3> -->
-                    <div class="education-column1">
-                        <h2>University of Waterloo</h2>
-                        <p>Master of Science in Computer Science</p>
-                    </div>
-                    <div class="education-column2">
-                        <p>May 2023 - present</p>
-                    </div>
-                    </div>
-                    <div class="education-row">
-                    <!-- <h3>Bachelor's</h3> -->
-                    <div class="education-column1">
-                        <h2>
-                            Sharif University of Technology
-                        </h2>
-                        <p>Bachelor of Science in Computer Engineering</p>
-                    </div>
-                    <div class="education-column2">
-                        <p>Sep 2017 - Jul 2022</p>
-                    </div>
-                    </div>
-                    <!-- Add more rows as needed -->
-                    <div class="education-row">
-                        <!-- <h3>Bachelor's</h3> -->
-                        <div class="education-column1">
-                            <h2>
-                                Young Scholars Club
-                            </h2>
-                            <p>Member of Iran’s Physics Olympiad team</p>
-                        </div>
-                        <div class="education-column2">
-                            <p>Jun 2016 - Jul 2017</p>
-                        </div>
-                        </div>
-                </div>
-            </div>
-          </div>
-
-          <div class="divider"></div>
-          
-          <!------- Honors ------->
-          <div id="honors">
-            <div class="container">
-                <h1 class="sub-title">Honors</h1>
-
-                <div class="honors-list">
-                    <div class="honors-row">
-                    <!-- <h3>Master</h3> -->
-                    <div class="honors-column1">
-                        <!-- <h2>University of Waterloo</h2> -->
-                        <p>International Physics Olympiad (IPHO) Gold Medalist</p>
-                    </div>
-                    <div class="honors-column2">
-                        <p>Jul 2017</p>
-                    </div>
-                    </div>
-
-                    <div class="honors-row">
-                    <div class="honors-column1">
-                        <!-- <h2>
-                            Sharif University of Technology
-                        </h2> -->
-                        <p>Iran’s National Physics Olympiad Gold Medalist</p>
-                    </div>
-                    <div class="honors-column2">
-                        <p>Jul 2016</p>
-                    </div>
-                    </div>
-                    <!-- Add more rows as needed -->
-                    
-                </div>
-
-            </div>
-          </div>
-
-          <div class="divider"></div>
-          
-          <div id="work">
-            <div class="container">
-
-              <h1 class="sub-title">Work Experience</h1>
-
-              <div class="research-list">
-
-                <div class="research-row">
-                  <!-- <i class="fa-solid fa-code"></i> -->
-                  <div class="research-column1">
-                    
-                    <div class="bordered-image">
-                        <img src="./images/BB.png" alt="Description">
-                    </div>
-                    
-                  </div>
-                  <div class="research-column2">
-                    <h2>MISP</h2>
-                    
-                    <p>
-                        &bull; Developed an AI-based End-to-End Cybersecurity Platform prototype to identify and analyze adversarial
-                        techniques, providing a broad overview of events to enhance security defenses.<br><br>
-                        
-                        &bull; Integrated the Malware Information Sharing Platform (MISP) project as a knowledge set along with
-                        Retrieval-Augmented Generation (RAG), Large Language Models, and Search Engine Indexing to
-                        identify cyber attacks.<br><br>
-
-                        <em>Jun. 2024 - Aug. 2024 , Waterloo, Canada</em>
-                    </p>
-
-                  </div>
-                </div>
-                </div>
-
-                <div class="research-row">
-                    <!-- <i class="fa-solid fa-code"></i> -->
-                    <div class="research-column1">
-                      
-                      <div class="bordered-image">
-                          <img src="./images/BB.png" alt="Description">
-                      </div>
-                      
-                    </div>
-                    <div class="research-column2">
-                      <h2>Cylance AI</h2>
-
-                      <p>
-                        &bull; Enhanced Cylance AI, Cybersecurity End-to-End platform, by advancement of performance in Clustering
-                        group of adversarial attacks.<br><br>
-
-                        &bull; Leveraged Data Bricks as a Big Data technology to boost threat detection and hunting, providing insights
-                        that strengthened security and informed effective response strategies.<br><br>
-
-                        <em>Jan. 2024 - Jun. 2024 , Waterloo, Canada</em><br><br>
-
-                        &bull; Collaborated with the Threat Hunting team as a Machine Learning Engineer.
-                      </p>
-                      
-                    </div>
-                  </div>
-                  </div>
-                </div>
-          </div>
-
-          <div class="divider"></div>
-        <!-- Research experience -->
-        
-        <div id="research">
-            <div class="container">
-              <h1 class="sub-title">Research Experience</h1>
-              <div class="research-list">
-                <div class="research-row">
-                  <!-- <i class="fa-solid fa-code"></i> -->
-                  <div class="research-column1">
-                    
-                    <div class="bordered-image">
-                        <img src="./images/ASD.png" alt="Description">
-                    </div>
-                    <!-- <p>
-                        <img src="./images/ASD.png">
-                    </p> -->
-                  </div>
-                  <div class="research-column2">
-                    <h2>Automated Scientific Discovery</h2>
-                    <p>
-                        &bull; Developing a reasoning-based Symbolic Regression tool that leverages Large Language Models along with metadata and axioms as a knowledge set to identify mathematical equations describing tabular datasets.<br><br>
-                        
-                        &bull; Utilizing and advancing <u><a href="https://arxiv.org/abs/2106.14131">Symbolic GPT</a></u> to identify interpretable equations from Physics datasets under the mentorship of Professor <u><a href="https://uwaterloo.ca/statistics-and-actuarial-science/profiles/ali-ghodsi">Ali Ghodsi</a></u>, driving significant progress in the field of symbolic regression.<br><br>
-                        
-                        <em>Jan. 2023 - Now , Waterloo, Canada</em>
-                    </p>
-                    
-                  </div>
-                </div>
-          
-                <div class="research-row">
-                  <!-- <i class="fa-solid fa-code"></i> -->
-                  <div class="research-column1">
-                    <div class="bordered-image">
-                        <img src="./images/bayesian_nn.png" alt="Description">
-                    </div>
-                    <!-- <p>
-                        <img src="./images/bayesian_nn.png">
-                    </p> -->
-                    
-                  </div>
-                  <div class="research-column2">
-                    
-                    <h2>Deep Bayesian Neural Networks</h2>
-                    <p>
-
-                        &bull; Employed Bayesian Inference in conjunction with Thompson sampling to address the Multi-armed Bandit problem through Reinforcement Learning.<br><br>
-    
-                        &bull; Conducted a comprehensive survey of Bayesian algorithms to determine the most suitable algorithm for designing a recommendation system based on industry-specific data.<br><br>
-                        
-                        <em>Sep. 2021 - Jun. 2022 , Tehran, Iran</em>
-                    </p>
-                    
-                  </div>
-                </div>
-          
-                <div class="research-row">
-                  <!-- <i class="fa-solid fa-code"></i> -->
-                  <div class="research-column1">
-                    <div class="bordered-image">
-                        <img src="./images/fed_atn.png" alt="Description">
-                    </div>
-                    <!-- <p>
-                        <img src="./images/fed_atn.png">
-                    </p> -->
-                  </div>
-                  <div class="research-column2">
-                    <h2>Concept Drift Adaptive Systems for Federated Learning</h2>
-                    <p>
-                        &bull; Developed a robust system resistant to unexpected data changes (Concept Drift) by utilizing Attentive Aggregation within Federated Learning, with applications in the Internet of Vehicles.<br><br>
-    
-                        &bull; Conducted empirical tests on the attentive model as part of the research team.<br><br>
-                        
-                        <em>Jun. 2021 - Apr. 2022 , Montreal, Remote</em>
-                    </p>
-                    
-                  </div>
-                </div>
-          
-                <!-- Add more research entries as needed -->
-              </div>
-            </div>
-          </div>
-          <div class="divider"></div>
-
-         <!-------projects------>
-
-         <div id="projects">
-            <div class="container">
-              <h1 class="sub-title">My Projects</h1>
-              <div class="projects-list">
-                <div class="projects-row">
-                  <!-- <div class="projects-column1">
-                    <p>
-                      <img src="./iStock-1135531400.jpg">
-                    </p>
-                  </div>
-                  <div class="projects-column2">
-                    <h2>Factorization Machines</h2>
-                    <p>Comparison of factorization machines method with common methods for classification and clustering
-                      about categorical data. Implementation of a recommendation system for YektaNet company’s merchandise.</p>
-                    <a href="https://medium.com/analytics-vidhya/classification-in-click-through-rate-prediction-in-display-advertising-a487a03f8631">Medium Link</a>
-                  </div> -->
-                  <div class="research-column1">
-                    <div class="bordered-image">
-                        <img src="./images/FM.png" alt="Description">
-                    </div>
-                    <!-- <p>
-                        <img src="./images/FM.png">
-                    </p> -->
-                </div>
-                <div class="research-column2">
-                    <h2>Factorization Machines</h2>
-                    <p>Comparison of factorization machines method with common methods for classification and clustering
-                        about categorical data. Implementation of a recommendation system for YektaNet company’s merchandise.
-                        <a href="https://medium.com/analytics-vidhya/classification-in-click-through-rate-prediction-in-display-advertising-a487a03f8631">Medium Link</a>
-                    </p>
-                      
-                </div>
-                </div>
-          
-                <div class="projects-row">
-                    <div class="research-column1">
-                        <div class="bordered-image">
-                            <img src="./images/tumor.png" alt="Description">
-                        </div>
-                        <!-- <p>
-                            <img src="./images/tumor.png">
-                        </p> -->
-                    </div>
-                    <div class="research-column2">
-                        <h2>Brain Tumor Diagnosis</h2>
-                        <p>Employed the VGG16 network for detecting tumors in brain images, and utilized the Grad-CAM algorithm
-                            to visualize the underlying reasons for VGG16's malignant tumor detection.
-                            <a href="https://github.com/aminravanbakhsh/ML-for-Bioinformatics/tree/main/tumor">Code</a>
-                        </p>
-                        
-                    </div>
-                </div>
-          
-                <div class="projects-row">
-                    <div class="research-column1">
-                        <div class="bordered-image">
-                            <img src="./images/heart.png" alt="Description">
-                        </div>
-                        <!-- <p>
-                            <img src="./images/heart.png">
-                        </p> -->
-                    </div>
-                    <div class="research-column2">
-                  <h2>Heartbeat classification</h2>
-                  <p>Classified ECG time series data using LSTM and CNN networks, and conducted a comparative analysis to
-                    highlight the advantages of LSTM over CNN.
-                    <a href="https://github.com/aminravanbakhsh/ML-for-Bioinformatics/tree/main/heart">Code</a>
+        <!-- Earlier exploration -->
+        <div class="explore reveal">
+            <div class="explore-text">
+                <p class="kicker">Before Slinky</p>
+                <h3>From SDF programs to grounded SVG</h3>
+                <p>
+                    I started with image-to-program generation. A vision encoder fed an autoregressive transformer that
+                    emits signed-distance-function programs, built as smooth unions of primitives and trained with
+                    GRPO on rendering rewards. Next came LoRA fine-tuning of <span class="hl">Qwen3-VL-8B</span> with
+                    chain-of-thought and GRPO for <em>grounded</em> SVG generation: each image part maps to its own
+                    SVG code, and related elements are grouped so they can be edited as parts. These experiments shaped Slinky's design.
                 </p>
-                  
-                    </div>
-                </div>
-          
-                <div class="projects-row">
-                    <div class="research-column1">
-                        <div class="bordered-image">
-                            <img src="./images/digit.png" alt="Description">
-                        </div>
-                        <!-- <p>
-                            <img src="./images/digit.png">
-                        </p> -->
-                    </div>
-                    <div class="research-column2">
-                  <h2>Digit Image Generator</h2>
-                  <p>Implemented a Generative Adversarial Networks (GANs) to generate artificial digit images that closely
-                    resemble real handwritten digits.
-                    <a href="https://github.com/aminravanbakhsh/ML-for-Bioinformatics/tree/main/digit">Code</a>
-                    </p>
-                  
-                    </div>
-                </div>
-          
-                <div class="projects-row">
-                    <div class="research-column1">
-                        <div class="bordered-image">
-                            <img src="./images/drowsiness.png" alt="Description">
-                        </div>
-                        <!-- <p>
-                            <img src="./images/drowsiness.png">
-                        </p> -->
-                    </div>
-                    <div class="research-column2">
-                  <h2>Driver Drowsiness Detection Assistant</h2>
-                  <p>Designed and implemented a driver drowsiness detection system, leveraging a neural network to analyze
-                    facial expressions and issue warnings. Successfully deployed the project on an Arduino board.
-                    <a href="https://github.com/aminravanbakhsh/drowsiness_detection">Code</a>
-                </p>
-                  
-                    </div>
-                </div>
-          
-                <div class="projects-row">
-                    <div class="research-column1">
-                        <div class="bordered-image">
-                            <img src="./images/IMDb.png" alt="Description">
-                        </div>
-                        <!-- <p>
-                            <img src="./images/IMDb.png">
-                        </p> -->
-                    </div>
-                    <div class="research-column2">
-                  <h2>Movie Recommendation System</h2>
-                  <p>Implemented a recommendation system using movie synopsis. The system includes a search engine that employs the
-                    TF-IDF (Term Frequency - Inverse Document Frequency) algorithm to find movies related to specific search terms.
-                    Furthermore, a Gaussian Mixture model is utilized to categorize movies into distinct clusters.
-                    <a href="https://github.com/aminravanbakhsh/MIR">Code</a>
-                </p>
-                  
-                  </div>
-                </div>
-              </div>
+                <p class="tags"><span>ViT</span><span>Autoregressive transformers</span><span>SDF</span><span>Qwen3-VL-8B</span><span>LoRA</span><span>GRPO</span><span>Chain-of-thought</span></p>
             </div>
-          </div>
-          
-          <div class="divider"></div>
+            <figure class="figure zoomable">
+                <img src="./images/image2sdf.jpg" alt="image2SDF: image to signed distance function via smooth union of primitives" loading="lazy">
+                <figcaption>image2SDF: an image decomposed into a smooth union of primitives, trained with GRPO. Click to enlarge.</figcaption>
+            </figure>
+        </div>
 
-          <!-- Teaching Experience -->
+        <!-- Palette -->
+        <div class="palette reveal">
+            <div class="palette-demo" aria-hidden="true">
+                <div class="wallpaper" id="wallpaper"></div>
+                <div class="icons" id="icons">
+                    <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+                </div>
+                <button class="pal-btn" id="palBtn" type="button">Try another wallpaper ↻</button>
+            </div>
+            <div>
+                <p class="kicker">Also at Huawei · HarmonyOS</p>
+                <h3>Wallpaper-driven icon color palettes</h3>
+                <p>
+                    Color extraction, ranking and palette matching that re-colour icons to match the user's wallpaper.
+                    This work contributed to an internal Huawei patent.
+                </p>
+                <p class="demo-note">The demo shows the idea only. It is not the production algorithm.</p>
+            </div>
+        </div>
+    </div>
+</section>
 
-          <div id="teaching">
-            <div class="container">
-                <h1 class="sub-title">Teaching</h1>
-                <div class="teaching-list">
-                    <div class="teaching-row">
-                        <div class="teaching-column1">
-                            <p>CE 401717: Machine Learning (Graduate course) - Spring 2022, Fall 2021</p>
-                        </div>
-                        <!-- <div class="teaching-column2">
-                            <p>Spring 2022, Fall 2021</p>
-                        </div> -->
-                    </div>
-                    <div class="teaching-row">
-                        <div class="teaching-column1">
-                            <p>CE 40951.5: Intelligent Analysis of Biomedical Images (Graduate course) - Spring 2022</p>
-                        </div>
-                        <!-- <div class="teaching-column2">
-                            <p>Spring 2022</p>
-                        </div> -->
-                    </div>
-                    <div class="teaching-row">
-                        <div class="teaching-column1">
-                            <p>CE 40417: Artificial Intelligence - Fall 2021 </p>
-                        </div>
-                        <!-- <div class="teaching-column2">
-                            <p>Fall 2021</p>
-                        </div> -->
-                    </div>
-                    <div class="teaching-row">
-                        <div class="teaching-column1">
-                            <p>CE 40181: Probability and Statistics - Fall 2020</p>
-                        </div>
-                        <!-- <div class="teaching-column2">
-                            <p>Fall 2020</p>
-                        </div> -->
-                    </div>
+<!-- ===================== RESEARCH ===================== -->
+<section id="research" class="section alt">
+    <div class="wrap">
+        <div class="section-head reveal">
+            <p class="kicker">02 · Master's research · University of Waterloo</p>
+            <h2>Guided SymbolicGPT: <em>teaching</em> a transformer what physics already knows</h2>
+            <p class="section-lede">
+                Symbolic regression recovers a closed-form equation from tabular data. I extended SymbolicGPT
+                (~45M parameters) with <strong>guidance tokens</strong> that encode properties the answer must satisfy, such as
+                symmetry, linearity, separability and convergence. Autoregressive equation generation is conditioned
+                on that structure instead of searching blindly.
+            </p>
+        </div>
+
+        <figure class="figure wide zoomable reveal">
+            <img src="./images/gsgpt_architecture.jpg" alt="Guided Symbolic GPT architecture: tabular data encoded by PointNet, meta tokens prepended to the expression token sequence of an autoregressive transformer" loading="lazy">
+            <figcaption>Recovering the on-axis magnetic field of a current loop. Meta tokens such as EVEN:z, DEC:|z| and LIN:I go in front of the expression tokens. Click to enlarge.</figcaption>
+        </figure>
+
+        <div class="gs-grid">
+            <div class="token-demo reveal">
+                <p class="mono small">input sequence</p>
+                <div class="tokens">
+                    <span class="tok meta">EVEN:z</span><span class="tok meta">DEC:|z|</span><span class="tok meta">LIN:I</span>
+                    <span class="tok expr">μ₀</span><span class="tok expr">*</span><span class="tok expr">I</span><span class="tok expr">*</span><span class="tok expr">R</span><span class="tok expr">^</span><span class="tok expr">2</span><span class="tok expr">/</span><span class="tok expr">…</span>
+                </div>
+                <p class="eq"><math><mi>B</mi><mo stretchy="false">(</mo><mi>z</mi><mo stretchy="false">)</mo><mo>=</mo><mfrac><mrow><msub><mi>μ</mi><mn>0</mn></msub><mi>I</mi><msup><mi>R</mi><mn>2</mn></msup></mrow><mrow><mn>2</mn><msup><mrow><mo>(</mo><msup><mi>R</mi><mn>2</mn></msup><mo>+</mo><msup><mi>z</mi><mn>2</mn></msup><mo>)</mo></mrow><mrow><mn>3</mn><mo>/</mo><mn>2</mn></mrow></msup></mrow></mfrac></math></p>
+            </div>
+            <div class="compare reveal">
+                <p class="result-title">Share of equations recovered (same architecture and capacity)</p>
+                <div class="bar-row"><span>R² ≥ 0.99 · baseline</span><div class="bar"><i style="--w:59%"></i></div><b>59%</b></div>
+                <div class="bar-row"><span>R² ≥ 0.99 · guided</span><div class="bar"><i style="--w:77%" class="accent"></i></div><b>77%</b></div>
+                <div class="bar-row"><span>R² ≥ 0.999 · baseline</span><div class="bar"><i style="--w:57%"></i></div><b>57%</b></div>
+                <div class="bar-row"><span>R² ≥ 0.999 · guided</span><div class="bar"><i style="--w:76%" class="accent"></i></div><b>76%</b></div>
+            </div>
+        </div>
+        <p class="note reveal">I also built the synthetic-data and end-to-end training pipelines. Supervised by <a href="https://uwaterloo.ca/statistics-and-actuarial-science/profiles/ali-ghodsi" target="_blank" rel="noopener">Ali Ghodsi</a> and Vijay Ganesh; builds on <a href="https://arxiv.org/abs/2106.14131" target="_blank" rel="noopener">SymbolicGPT</a>.</p>
+
+        <!-- BlackBerry -->
+        <div class="split reveal" id="blackberry">
+            <div>
+                <p class="kicker">03 · BlackBerry · Threat Hunting Team</p>
+                <h3 class="h3-lg">LLM + retrieval for adversarial-technique analysis</h3>
+                <p>
+                    I built an AI-driven cybersecurity prototype that connects the Malware Information Sharing
+                    Platform (MISP) with Cylance AI alerts. Alerts and threat intel become documents, which are
+                    embedded, retrieved by vector search, reranked by an LLM, and summarized into event-level insight
+                    for threat hunters.
+                </p>
+                <p>
+                    Replacing traditional ML components with LLM-based workflows made adversarial-technique analysis
+                    <strong>10× faster</strong> at big-data scale, on Databricks and Spark.
+                </p>
+                <p class="tags"><span>RAG</span><span>LLM reranking</span><span>Vector search</span><span>MISP</span><span>PySpark</span><span>Databricks</span></p>
+            </div>
+            <figure class="figure zoomable">
+                <img src="./images/misp_rag_pipeline.jpg" alt="Pipeline: MISP and Cylance alerts to documents, embeddings, vector retrieval, LLM reranking and analysis on Databricks" loading="lazy">
+                <figcaption>From raw logs and threat intel to analyst-ready insight. Click to enlarge.</figcaption>
+            </figure>
+        </div>
+    </div>
+</section>
+
+<!-- ===================== EXPERIENCE ===================== -->
+<section id="experience" class="section">
+    <div class="wrap">
+        <div class="section-head reveal">
+            <p class="kicker">04 · Experience</p>
+            <h2>Where I've <em>worked</em></h2>
+        </div>
+
+        <ol class="timeline">
+            <li class="reveal">
+                <div class="tl-date">Dec 2025 — Present</div>
+                <div class="tl-card">
+                    <h3>Huawei <span class="muted">· Vancouver</span></h3>
+                    <p class="tl-role">Machine Learning Researcher | Graphics Team</p>
+                    <p>Slinky (CVPR 2027 submission): diffusion LoRA adapters, keyframe distillation and region matching for continuous SVG sliders. Earlier: SDF program generation and Qwen3-VL-8B + GRPO for grounded SVG. Also wallpaper-based icon palette transfer for HarmonyOS (internal patent).</p>
+                </div>
+            </li>
+            <li class="reveal">
+                <div class="tl-date">Jan 2024 — Apr 2026</div>
+                <div class="tl-card">
+                    <h3>University of Waterloo</h3>
+                    <p class="tl-role">Graduate Research Assistant | Automated Scientific Discovery</p>
+                    <p>Guided SymbolicGPT: guidance tokens for transformer-based symbolic regression; synthetic data and training pipelines.</p>
+                </div>
+            </li>
+            <li class="reveal">
+                <div class="tl-date">Jan 2024 — Aug 2024</div>
+                <div class="tl-card">
+                    <h3>BlackBerry <span class="muted">· Waterloo</span></h3>
+                    <p class="tl-role">Machine Learning Software Developer Intern | Threat Hunting Team</p>
+                    <p>MISP + RAG + LLM platform prototype for adversarial-technique analysis; LLM-based workflows 10× faster than the previous ML pipeline.</p>
+                </div>
+            </li>
+            <li class="reveal">
+                <div class="tl-date">Sep 2021 — Jun 2022</div>
+                <div class="tl-card">
+                    <h3>Sharif University of Technology</h3>
+                    <p class="tl-role">Undergraduate Research Assistant | Deep Bayesian Neural Networks</p>
+                    <p>Recommendation framed as a multi-armed bandit. Bayesian inference with Thompson sampling, and a comparison of Bayesian algorithms that <strong>cut cumulative regret by 67%</strong>.</p>
+                </div>
+            </li>
+        </ol>
+
+        <div class="edu-honors">
+            <div class="reveal">
+                <h3 class="block-title">Education</h3>
+                <div class="edu">
+                    <div class="edu-row"><div><strong>University of Waterloo</strong><p>M.Sc. Computational Mathematics</p></div><span class="muted">May 2023 — Apr 2026</span></div>
+                    <div class="edu-row"><div><strong>Sharif University of Technology</strong><p>B.Sc. Computer Engineering</p></div><span class="muted">Sep 2017 — Jul 2022</span></div>
                 </div>
             </div>
-          </div>
-
-          <div class="divider"></div>
-
-        <!-- Contact -->
-        <div id="contact">
-            <div class="container">
-                <div class="row">
-                    <div class="contact-left">
-                        <h1 class="sub-title">Contact Me</h1>
-                        <p>
-                            <i class="fa-regular fa-paper-plane"></i> <a href="amin.ravanbakhsh@uwaterloo.ca">amin.ravanbakhsh@uwaterloo.ca</a>
-                        </p>
-                        
-                        <p>
-                            <i class="fa fa-github" style="font-size:30px"></i><a href="https://github.com/aminravanbakhsh">github.com/aminravanbakhsh</a>
-                        </p>
-                        
-                        <p>
-                            <i class="fa-brands fa-linkedin"></i><a href="https://www.linkedin.com/in/amin-ravanbakhsh-b03172219/">https://www.linkedin.com/in/amin-ravanbakhsh-b03172219/</a>
-                        </p>
-                    </div>
-
-                    <div class="contact-left">
-                        
-                    </div>
+            <div class="reveal">
+                <h3 class="block-title">Honors</h3>
+                <div class="medals">
+                    <div class="medal gold"><span class="medal-icon">★</span><div><strong>International Physics Olympiad</strong><p>Gold Medal · Jul 2017</p></div></div>
+                    <div class="medal gold"><span class="medal-icon">★</span><div><strong>Iran's National Physics Olympiad</strong><p>Gold Medal · Jul 2016</p></div></div>
+                    <div class="medal"><span class="medal-icon">◆</span><div><strong>University of Waterloo</strong><p>Fully funded graduate admission · May 2023</p></div></div>
                 </div>
             </div>
         </div>
+    </div>
+</section>
 
-        <script>
-            var tablinks = document.getElementsByClassName("tab-links");
-            var tabcontents = document.getElementsByClassName("tab-contents");
+<!-- ===================== PROJECTS ===================== -->
+<section id="projects" class="section alt">
+    <div class="wrap">
+        <div class="section-head reveal">
+            <p class="kicker">05 · Projects</p>
+            <h2>Side <em>projects</em></h2>
+        </div>
 
-            function opentab(tabname){
-                for(tablink of tablinks){
-                    tablink.classList.remove("active-link");
-                }
+        <div class="proj-grid">
+            <a class="proj featured reveal" href="https://github.com/aminravanbakhsh/agentic_trader" target="_blank" rel="noopener">
+                <div class="proj-icon">⌁</div>
+                <h3>Agentic Finance Analysis API</h3>
+                <p>Answers financial queries with tool-calling agents over MCP tools and a FAISS RAG index. Ships as a containerized FastAPI service with GitHub Actions CI/CD to Amazon ECR.</p>
+                <p class="tags"><span>LangChain</span><span>MCP</span><span>RAG</span><span>FAISS</span><span>FastAPI</span><span>AWS</span></p>
+                <span class="proj-link">GitHub ↗</span>
+            </a>
+            <div class="proj featured reveal">
+                <div class="proj-icon">◎</div>
+                <h3>AI-Powered Fashion Recommendation</h3>
+                <p>Two-stage retrieval: embedding-based similarity search, then LLM verification and reranking of candidates, adjusted by user feedback.</p>
+                <p class="tags"><span>Embeddings</span><span>LLM reranking</span><span>RAG</span></p>
+            </div>
+            <a class="proj reveal" href="https://github.com/aminravanbakhsh/PPE_Detection" target="_blank" rel="noopener">
+                <h3>PPE Detection</h3>
+                <p>Fine-tuned YOLOv8m on SH17 extended with face-shield data, with a containerized FastAPI inference API.</p>
+                <span class="proj-link">GitHub ↗</span>
+            </a>
+            <a class="proj reveal" href="https://medium.com/analytics-vidhya/classification-in-click-through-rate-prediction-in-display-advertising-a487a03f8631" target="_blank" rel="noopener">
+                <h3>Factorization Machines for CTR</h3>
+                <p>Factorization machines vs. standard classifiers on categorical ad data; recommender for YektaNet.</p>
+                <span class="proj-link">Medium ↗</span>
+            </a>
+            <a class="proj reveal" href="https://github.com/aminravanbakhsh/ML-for-Bioinformatics/tree/main/tumor" target="_blank" rel="noopener">
+                <h3>Brain Tumor Diagnosis</h3>
+                <p>VGG16 classifier with Grad-CAM explanations of malignant predictions.</p>
+                <span class="proj-link">GitHub ↗</span>
+            </a>
+            <a class="proj reveal" href="https://github.com/aminravanbakhsh/drowsiness_detection" target="_blank" rel="noopener">
+                <h3>Driver Drowsiness Detection</h3>
+                <p>Facial-state classifier deployed on an Arduino board.</p>
+                <span class="proj-link">GitHub ↗</span>
+            </a>
+        </div>
+    </div>
+</section>
 
-                for(tabcontent of tabcontents){
-                    tabcontent.classList.remove("active-tab");
-                }
-                event.currentTarget.classList.add("active-link");
-                document.getElementById(tabname).classList.add("active-tab");
-            }
-        </script>      
+<!-- ===================== ABOUT ===================== -->
+<section id="about" class="section">
+    <div class="wrap about">
+        <div class="reveal">
+            <p class="kicker">06 · About</p>
+            <h2>Physics first, <em>then</em> machine learning</h2>
+            <p>
+                I came to ML from physics. I won gold at the International Physics Olympiad in 2017 and taught
+                olympiad physics in Iran from 2017 to 2023. I also TA'd Machine Learning, Artificial Intelligence,
+                Biomedical Image Analysis and Probability at Sharif. That background shows up in my work as a
+                preference for structure: equations that obey symmetries, and vector graphics that stay editable.
+            </p>
+            <p>
+                I'm looking for ML engineering and applied research roles in generative AI, multimodal models and LLM systems.
+            </p>
+        </div>
+        <div class="skills reveal">
+            <div><h4>Models &amp; training</h4><p>Transformers, LLMs, VLMs, diffusion, ViT, Qwen, BERT, LoRA, QLoRA, PEFT, GRPO, PPO, distillation</p></div>
+            <div><h4>Retrieval &amp; ML engineering</h4><p>RAG, FAISS, LangChain, MCP, Spark, Databricks, MLflow, Docker, AWS, CUDA</p></div>
+            <div><h4>Languages &amp; libraries</h4><p>Python, C++, SQL, PyTorch, TensorFlow, Hugging Face, scikit-learn, NumPy, pandas</p></div>
+            <div><h4>Research &amp; evaluation</h4><p>Experimental design, benchmarking, optimization, Bayesian inference, interpretability</p></div>
+        </div>
+    </div>
+</section>
 
-    </body>
+<!-- ===================== CONTACT ===================== -->
+<section id="contact" class="section contact">
+    <div class="wrap reveal">
+        <h2>Let's <em>talk</em>.</h2>
+        <p class="section-lede">Email is the fastest way to reach me, about roles or research collaborations.</p>
+        <a class="contact-mail" href="mailto:amin.ravanbakhsh@uwaterloo.ca">amin.ravanbakhsh@uwaterloo.ca</a>
+        <div class="contact-links">
+            <a href="https://github.com/aminravanbakhsh" target="_blank" rel="noopener">GitHub ↗</a>
+            <a href="https://www.linkedin.com/in/amin-ravanbakhsh-b03172219/" target="_blank" rel="noopener">LinkedIn ↗</a>
+            <a href="./CV.pdf" target="_blank" rel="noopener">CV ↗</a>
+        </div>
+    </div>
+</section>
+
+</main>
+
+<footer class="footer"><div class="wrap">© 2026 Amin Ravanbakhsh</div></footer>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Enlarged figure">
+    <button class="lb-close" id="lbClose" aria-label="Close">×</button>
+    <img id="lbImg" alt="">
+</div>
+
+<script src="main.js"></script>
+</body>
 </html>
